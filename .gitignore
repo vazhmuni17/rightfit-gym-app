@@ -1,0 +1,25 @@
+# Build outputs & caches
+**/target/
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.kotlin/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE & artifacts
+.idea/
+*.iml
+.artifacts/
+
+# Secrets & local configs
+*.p8
+*.jks
+*.keystore
+*.pem
+*.p12
+**/key.properties
+**/local.properties
+.env
+.env.*
+!.env.example
